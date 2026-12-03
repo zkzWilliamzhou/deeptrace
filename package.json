@@ -1,5 +1,5 @@
 {
-  "name": "deeptrace",
+  "name": "@zkzwilliamzhou/deeptrace",
   "version": "0.1.0",
   "description": "deeptrace - Advanced developer tool",
   "main": "dist/index.js",
@@ -12,7 +12,11 @@
     "start": "node dist/cli.js",
     "cli": "node dist/cli.js"
   },
-  "keywords": ["developer", "tool", "cli"],
+  "keywords": [
+    "developer",
+    "tool",
+    "cli"
+  ],
   "author": "WorkBuddy",
   "license": "MIT",
   "devDependencies": {
