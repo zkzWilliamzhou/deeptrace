@@ -1,5 +1,7 @@
 # deeptrace
 
+> **Install note (2026-12-03):** the unscoped name on the public registry belongs to a different project. This repository is not published there. Use the GitHub install command below until the scoped package `@zkzwilliamzhou/deeptrace` is released.
+
 **Distributed tracing and debugging tool. Deep inspection of request flows across services.**
 
 ## 描述
@@ -16,7 +18,7 @@ deeptrace 提供分布式追踪能力，帮助开发者深度调试跨服务请�
 ## 安装
 
 ```bash
-pip install deeptrace
+pip install "git+https://github.com/zkzWilliamzhou/deeptrace.git"
 ```
 
 ## 使用
